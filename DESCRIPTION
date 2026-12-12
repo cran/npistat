@@ -1,0 +1,34 @@
+Package: npistat
+Type: Package
+Title: Nonparametric Predictive Inference for Censored and Bernoulli
+        Data
+Version: 0.2.0
+Authors@R: person("M. Theodor", "Loots", role = c("aut", "cre"), email = "theo.loots@gmail.com",
+                    comment = c(ORCID = "0000-0001-7722-3913"))
+Description: Lower and upper probabilities for future observations under Hill's assumption A(n)
+    (Hill 1968 <doi:10.1080/01621459.1968.11009286>), expressed through M-functions. For data
+    censored on the right, the left or within intervals of arbitrary width, the package gives the
+    M-functions of a sharing assumption that reproduces the right-censored theory of Coolen and Yan
+    (2004) <doi:10.1016/j.jspi.2003.07.004> exactly, the estimator of Turnbull (1976)
+    <doi:10.1111/j.2517-6161.1976.tb01597.x>, and survival bounds for the next observation that
+    contain that estimator under every censoring pattern. For Bernoulli data it gives bounds on the
+    number of events among several future observations (Coolen 1998
+    <doi:10.1016/S0167-7152(97)00081-3>), and the same bounds from censored data by completions.
+    The same C sources back the 'Python' package 'npistat'.
+URL: https://github.com/mtloots/npistat
+BugReports: https://github.com/mtloots/npistat/issues
+License: GPL-3
+Encoding: UTF-8
+Language: en-GB
+Imports: stats
+NeedsCompilation: yes
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
+Packaged: 2026-11-19 11:54:37 UTC; home
+Author: M. Theodor Loots [aut, cre] (ORCID:
+    <https://orcid.org/0000-0001-7722-3913>)
+Maintainer: M. Theodor Loots <theo.loots@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-12 11:20:02 UTC
